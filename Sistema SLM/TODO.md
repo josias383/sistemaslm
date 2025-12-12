@@ -1,0 +1,1 @@
+- [x] Update contact form to send data via email using Formspree

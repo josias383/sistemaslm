@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apoyo Mental - Tu Espacio Seguro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo" aria-label="ApoyoMental">
+                <img src="assets/logo.png" alt="ApoyoMental" class="logo-img">
+            </a>
+            <ul id="nav-links">
+                 <li><a href="recursos.html">Recursos</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger-button" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Encuentra calma y apoyo en tu camino</h1>
+            <p>No estás solo. Estamos aquí para ofrecerte recursos y un espacio seguro para tu bienestar mental.</p>
+            <a href="recursos.html" class="cta-button">Nuestros Recursos</a>
+        </section>
+
+        <section class="frases-section">
+            <h2>Inspiración para tu Día</h2>
+            <div class="frases-container">
+                <div class="frase-card frase-left">
+                    <div class="frase-blob">
+                        <img src="creame una imagen tipo foto con estas caracteristicas _Tu cuerpo mantiene el marcador de tu bienestar_.jpg" alt="Serenidad">
+                    </div>
+                    <p class="frase-texto">"La paz comienza cuando termina la expectativa"</p>
+                </div>
+
+                <div class="frase-card frase-right">
+                    <div class="frase-blob">
+                        <img src="creame otro con estas caracteristicas Tu cuerpo mantiene el marcador de tu bienestar_.jpg" alt="Fortaleza">
+                    </div>
+                    <p class="frase-texto">"Tu cuerpo mantiene el marcador de tu bienestar"</p>
+                </div>
+
+                <div class="frase-card frase-left">
+                    <div class="frase-blob">
+                        <img src="dame otra con esta _Cada día es una nueva oportunidad para crecer_.jpg" alt="Esperanza">
+                    </div>
+                    <p class="frase-texto">"Cada día es una nueva oportunidad para crecer"</p>
+                </div>
+
+                <div class="frase-card frase-right">
+                    <div class="frase-blob">
+                        <img src="dame otra con esta El autocuidado no es egoísmo, es necesidad_.jpg" alt="Equilibrio">
+                    </div>
+                    <p class="frase-texto">"El autocuidado no es egoísmo, es necesidad"</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 ApoyoMental. Todos los derechos reservados.</p>
+            <p class="disclaimer">
+                <strong>Descargo de responsabilidad:</strong> Este sitio no reemplaza el consejo médico profesional. Si estás en una crisis, por favor, contacta a un profesional de la salud o llama a una línea de ayuda de emergencia.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburgerButton = document.getElementById('hamburger-button');
+        const navLinks = document.getElementById('nav-links');
+
+        hamburgerButton.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburgerButton.classList.toggle('active');
+        });
+
+        function toggleDescription(button) {
+            const container = button.parentElement;
+            const shortDesc = container.querySelector('.product-description-short');
+            const fullDesc = container.querySelector('.product-description-full');
+            
+            if (fullDesc.style.display === 'none') {
+                shortDesc.style.display = 'none';
+                fullDesc.style.display = 'block';
+                button.textContent = 'Leer menos';
+            } else {
+                shortDesc.style.display = 'block';
+                fullDesc.style.display = 'none';
+                button.textContent = 'Leer más';
+            }
+        }
+    </script>
+
+</body>
+</html>

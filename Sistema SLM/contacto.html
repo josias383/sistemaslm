@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Apoyo Mental</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo" aria-label="ApoyoMental">
+                <img src="assets/logo.png" alt="ApoyoMental" class="logo-img">
+            </a>
+            <ul id="nav-links">
+                <li><a href="recursos.html">Recursos</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger-button" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+    <main>
+        <section class="contacto-section">
+            <h1>Ponte en Contacto</h1>
+            <p class="section-subtitle">Nos encantaría escucharte. Déjanos un mensaje y nos pondremos en contacto pronto.</p>
+            
+            <div class="contacto-container">
+                <div class="contacto-info">
+                    <h2>Información de Contacto</h2>
+                    
+                    <div class="info-item">
+                        <h3>Email</h3>
+                        <p><a href="mailto:info@apoyomental.com">concejossalud@gmail.com</a></p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <h3>Teléfono</h3>
+                        <p><a href="tel:+1234567890">+591 76918840</a></p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Redes Sociales</h3>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/profile.php?id=61579877961696" target="_blank" rel="noopener noreferrer">Facebook</a>
+                            <a href="https://www.instagram.com/concejossalud/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                            <a href="https://www.tiktok.com/@concejossalud?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer">TikTok</a>
+                            <a href="https://www.youtube.com/@concejossalud" target="_blank" rel="noopener noreferrer">YouTube</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contacto-form">
+                    <h2>Formulario de Contacto</h2>
+                    <!-- Reemplaza la URL de abajo con la URL de tu formulario de Formspree -->
+                    <form action="https://formspree.io/f/mnnelvnl" method="POST" id="contactForm">
+                        <div class="form-group">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="asunto">Asunto</label>
+                            <input type="text" id="asunto" name="asunto" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+                        </div>
+
+                        <button type="submit" class="cta-button">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 ApoyoMental. Todos los derechos reservados.</p>
+            <p class="disclaimer">
+                <strong>Descargo de responsabilidad:</strong> Este sitio no reemplaza el consejo médico profesional. Si estás en una crisis, por favor, contacta a un profesional de la salud o llama a una línea de ayuda de emergencia.
+            </p>
+        </div>
+    </footer>
+    <script>
+        const hamburgerButton = document.getElementById('hamburger-button');
+        const navLinks = document.getElementById('nav-links');
+        hamburgerButton.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburgerButton.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

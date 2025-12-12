@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos - Apoyo Mental</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo" aria-label="ApoyoMental">
+                <img src="assets/logo.png" alt="ApoyoMental" class="logo-img">
+            </a>
+            <ul id="nav-links">
+                <li><a href="recursos.html">Recursos</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger-button" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+    <main>
+        <section id="recursos" class="recursos-section">
+            <h2>Descarga Nuestra Guía</h2>
+            <p class="section-subtitle">Herramientas y lecturas para acompañarte en tu día a día.</p>
+            <div class="recursos-grid">
+                <article class="card">
+                    <h3>Descarga nuestra Guía</h3>
+                    <p>Obtén nuestra guía completa sobre bienestar mental en formato PDF para leerla cuando quieras.</p>
+                    <a href="guia_completa_salud_mental.pdf" download="Guia_Salud_Mental_ApoyoMental.pdf" class="cta-button">Descargar Guía</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="productos" class="productos-section">
+            <h2>Nuestros Productos</h2>
+            <p class="section-subtitle">Productos seleccionados para tu bienestar y autocuidado.</p>
+            <div class="productos-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/REINICIATUMENTE.webp" alt="Diario Mindfulness">
+                    </div>
+                    <div class="product-info">
+                        <h3>Salud mental: herramientas para cuidar tu bienestar personal</h3>
+                        <div class="product-description-container">
+                            <p class="product-description-short">Guía práctica para recuperar el equilibrio emocional.</p>
+                            <p class="product-description-full hidden">«Reinicia tu Mente» es una guía práctica diseñada para quienes desean recuperar el equilibrio emocional y mejorar su salud mental, especialmente aquellos que sufren de estrés y ansiedad.</p>
+                            <button class="read-more-btn" onclick="toggleDescription(this)">Leer más</button>
+                        </div>
+                        <p class="product-price">$19.99</p>
+                        <a href="https://pay.hotmart.com/K96085620W?sck=HOTMART_PRODUCT_PAGE&off=pxnc5ls5&hotfeature=32" class="add-to-cart-button">Añadir al Carrito</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/ChatGPTImage14jun202510_17_37am.webp" alt="Libro Autoayuda">
+                    </div>
+                    <div class="product-info">
+                        <h3>Salud Consciente: Guía Integral para Transformar tu Bienestar Físico y Mental</h3>
+                        <div class="product-description-container">
+                            <p class="product-description-short">Técnicas para manejar el estrés y ansiedad.</p>
+                            <p class="product-description-full hidden">Un ebook práctico y motivador para personas que quieren transformar su salud desde un enfoque natural, accesible y consciente, sin dietas extremas ni ejercicios agotadores. Ideal para quienes buscan bienestar integral (cuerpo + mente).</p>
+                            <button class="read-more-btn" onclick="toggleDescription(this)">Leer más</button>
+                        </div>
+                        <p class="product-price">$27.00</p>
+                        <a href="https://pay.hotmart.com/K100287826U?sck=HOTMART_PRODUCT_PAGE&off=83hqtds3&hotfeature=32&bid=1764796867518" class="add-to-cart-button">Añadir al Carrito</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/PortadaparaHotmart.png" alt="Velas Aromáticas">
+                    </div>
+                    <div class="product-info">
+                        <h3>PLATO SANO, MENTE CLARA</h3>
+                        <p class="product-description-full hidden">Descubre cómo la nutrición influye directamente en tu bienestar mental con "Plato Sano, Mente Clara", un eBook integral diseñado para aquellos que buscan mejorar su salud mental a través de la alimentación</p>
+                        <button class="read-more-btn" onclick="toggleDescription(this)">Leer más</button>
+                        <p class="product-price">$14.97</p>
+                        <a href="https://pay.hotmart.com/T93850471V?sck=HOTMART_PRODUCT_PAGE&off=1yx3nw8j&hotfeature=32" class="add-to-cart-button">Añadir al Carrito</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 ApoyoMental. Todos los derechos reservados.</p>
+            <p class="disclaimer">
+                <strong>Descargo de responsabilidad:</strong> Este sitio no reemplaza el consejo médico profesional. Si estás en una crisis, por favor, contacta a un profesional de la salud o llama a una línea de ayuda de emergencia.
+            </p>
+        </div>
+    </footer>
+    <script>
+        const hamburgerButton = document.getElementById('hamburger-button');
+        const navLinks = document.getElementById('nav-links');
+        hamburgerButton.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburgerButton.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
